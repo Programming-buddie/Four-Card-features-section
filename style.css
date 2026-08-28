@@ -41,7 +41,7 @@ section{
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    height: 700px;
+    height: 500px;
     padding: 30px;
 }
 section #head-1{
@@ -52,35 +52,43 @@ section #head-1{
     flex-direction: row;
     gap: 50px;
     background-color: rgb(86, 199, 21);
+    padding: 30px;
+    
 }
 .middle-section{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
     background-color: white;
     margin-bottom: 10px;
+    height: 400px;
 }
 .first,.second,.third,.last{
     background-color: blueviolet;
-    height: 150px;
+    height: 135px;
     border-radius: 10px;
+    width: 190px;
+    box-shadow: 10px 10px 1px rgb(0, 0, 0);
 }
 .first{
     margin: 100px 0px 0px 50px ;
     border-top-color:hsl(180, 62%, 55%);
     border-top-style: solid;
-    border-top-width: 10px;
+    border-top-width: 4px;
 }
 .second{
     border-top-color:hsl(0, 78%, 62%);
     border-top-style: solid;
-    border-top-width: 10px;
+    border-top-width: 4px;
 }
 .third{
     border-top-color: hsl(34, 97%, 64%);
     border-top-style: solid;
-    border-top-width: 10px;
+    border-top-width: 4px;
 }
 .last{
     border-top-color:hsl(212, 86%, 64%);
     border-top-style: solid;
-    border-top-width: 10px;
+    border-top-width: 4px;
     margin: 100px 50px 0px -20px;
 }
