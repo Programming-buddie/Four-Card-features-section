@@ -97,3 +97,24 @@ section #head-summary{
     color: hsl(212, 6%, 44%);
     font-weight: 400;
 }
+
+@media (max-width: 600px){
+    section #head-summary{
+        width: 19rem;
+    }
+    .card-section{
+        margin: -3rem 0rem 0rem 1rem;
+        flex-direction: column;
+        align-items: center;
+        align-content: center;
+    }
+    .middle-section{
+        gap: 3rem;
+    }
+    .first{
+        margin: 5rem 0px 0px -1.25rem;
+    }
+    .last{
+        margin: 0rem 0px 0px -1.25rem;
+    }
+}
